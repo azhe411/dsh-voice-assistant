@@ -262,4 +262,4 @@ dsh-voice-assistant/
 
 ## License
 
-MIT
+[MITNC-1.0](LICENSE)
